@@ -417,7 +417,7 @@ class Launcher(TableObjectFixed, ABC):
 
 
 class ChargedLauncher(Launcher):
-    "class for a Launcher which charges when pressing space. Currently also playing new game sound which is not its main task"
+    """class for a Launcher which charges when pressing space. Currently also playing new game sound which is not its main task"""
     def __init__(
         self, pos_x, pos_y, width, height, image_name, angle, force, ball, display
     ) -> None:
