@@ -25,7 +25,7 @@ import math
 from abc import ABC, abstractmethod
 
 
-class Settings(object):
+class Settings():
     """class with pygame settings, cannot be changed by user"""
     window = {"width": 800, "height": 800}
     fps = 120
@@ -101,7 +101,7 @@ class Score(pygame.sprite.Sprite):
         self.scoredisplay.draw(screen)
 
 
-class Timer(object):
+class Timer():
     """returns if a certain time has passed"""
     def __init__(self, duration, with_start=True) -> None:
         self.duration = duration
@@ -541,7 +541,7 @@ class DebugLauncher(Launcher):
         self.rect.center = (self.pos_x, self.pos_y)
 
 
-class Table(object):
+class Table():
     """class which holds all objects and is responsible to execute events"""
     def __init__(self) -> None:
         self.width = 500
@@ -787,7 +787,7 @@ class Table(object):
         self.ball.draw(screen)
 
 
-class Background(object):
+class Background():
     """class for the background of the game"""
     def __init__(self) -> None:
         super().__init__()
@@ -798,7 +798,7 @@ class Background(object):
         screen.blit(self.image, (0, 0))
 
 
-class Game(object):
+class Game():
     """main class"""
     def __init__(self) -> None:
         super().__init__()
